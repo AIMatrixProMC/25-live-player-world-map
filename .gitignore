@@ -1,0 +1,14 @@
+# Go build output
+live-player-world-map
+live-player-world-map.exe
+*.exe
+
+# Logs / local env
+*.log
+.env
+.env.*
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
